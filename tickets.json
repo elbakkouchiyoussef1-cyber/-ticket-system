@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titel": "Drucker offline",
+    "beschreibung": "Drucker im 2. OG reagiert nicht",
+    "prioritaet": "hoch",
+    "status": "geschlossen",
+    "erstellt": "09.06.2026 00:22",
+    "notiz": []
+  },
+  {
+    "id": 2,
+    "titel": "drucker aus",
+    "beschreibung": "hoch",
+    "prioritaet": "hoch",
+    "status": " ",
+    "erstellt": "09.06.2026 19:07",
+    "notiz": []
+  }
+]
